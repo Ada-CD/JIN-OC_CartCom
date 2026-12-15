@@ -2,7 +2,7 @@
 
 This is a Unity project that loads a [PICO-8](https://www.lexaloffle.com/pico-8.php) cartridge from a physical EEPROM,
 via an Arduino.
-This has been tested with Unity ***6000.0.63f1***.
+This has been tested with Unity ***6000.2.12f1***.
 
 It allows connecting to a serial port from the interface, loading a cartridge via the serial port and starting
 the PICO-8 console with it.  
